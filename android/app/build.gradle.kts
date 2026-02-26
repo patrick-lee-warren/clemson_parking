@@ -56,7 +56,7 @@ android {
     }
 
     defaultConfig {
-        buildConfigField("String", "PARKING_API_BASE_URL", "\"http://10.0.2.2:8000/\"")
+        buildConfigField("String", "PARKING_API_BASE_URL", "\"https://clemson-parking-proxy.onrender.com/\"")
     }
 }
 
