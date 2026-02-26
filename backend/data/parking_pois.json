@@ -1,0 +1,2191 @@
+[
+  {
+    "zone_id": 314,
+    "zone_name": "Ave. of Champions West 24-Hour Employee",
+    "marker_name": "Ave of Champions West",
+    "lat": 34.679333,
+    "lng": -82.847121,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Ave.%20of%20Champions%20West%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 122,
+    "zone_name": "E-05 24-Hour Employee",
+    "marker_name": "E-05",
+    "lat": 34.681124,
+    "lng": -82.840406,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-05%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 93,
+    "zone_name": "E-06 24-Hour Employee",
+    "marker_name": "E-06",
+    "lat": 34.678441,
+    "lng": -82.834673,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-06%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 127,
+    "zone_name": "E-11 24-Hour Employee",
+    "marker_name": "E-11",
+    "lat": 34.681907,
+    "lng": -82.837877,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-11%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 138,
+    "zone_name": "E-28 24-Hour Employee",
+    "marker_name": "E-28",
+    "lat": 34.682153,
+    "lng": -82.829584,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-28%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 141,
+    "zone_name": "E-32 24-Hour Employee",
+    "marker_name": "E-32",
+    "lat": 34.678339,
+    "lng": -82.838124,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-32%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 297,
+    "zone_name": "E-33 24-Hour Employee",
+    "marker_name": "E-33",
+    "lat": 34.676674,
+    "lng": -82.832731,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-33%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 340,
+    "zone_name": "E-35 24-Hour Employee",
+    "marker_name": "E-35",
+    "lat": 34.678955,
+    "lng": -82.840595,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-35%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 144,
+    "zone_name": "E-37 24-Hour Employee",
+    "marker_name": "E-37",
+    "lat": 34.681285,
+    "lng": -82.834339,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-37%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 259,
+    "zone_name": "Lightsey Commons 24-Hour Employee",
+    "marker_name": "Lightsey Commons",
+    "lat": 34.674209,
+    "lng": -82.826917,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Lightsey%20Commons%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 265,
+    "zone_name": "Omicron Pi St. 24-Hour Employee",
+    "marker_name": "Omicron Pi St.",
+    "lat": 34.677323,
+    "lng": -82.826932,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Omicron%20Pi%20St.%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 239,
+    "zone_name": "Press Rd. 24-Hour Employee",
+    "marker_name": "Press Rd.",
+    "lat": 34.677706,
+    "lng": -82.844679,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Press%20Rd.%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 162,
+    "zone_name": "R-09 24-Hour Employee",
+    "marker_name": "R-09",
+    "lat": 34.680822,
+    "lng": -82.827764,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-09%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 311,
+    "zone_name": "South Palmetto Blvd. 24-Hour Employee",
+    "marker_name": "South Palmetto Blvd.",
+    "lat": 34.675858,
+    "lng": -82.838973,
+    "categories": [
+      "24-Hour Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/South%20Palmetto%20Blvd.%2024-Hour%20Employee"
+  },
+  {
+    "zone_id": 146,
+    "zone_name": "Bryan Cr. Accessible",
+    "marker_name": "Bryan Cr.",
+    "lat": 34.677532,
+    "lng": -82.832455,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Bryan%20Cr.%20Accessible"
+  },
+  {
+    "zone_id": 147,
+    "zone_name": "Byrnes Hall Accessible",
+    "marker_name": "Byrnes Hall",
+    "lat": 34.677566,
+    "lng": -82.830906,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Byrnes%20Hall%20Accessible"
+  },
+  {
+    "zone_id": 112,
+    "zone_name": "C-03 Accessible",
+    "marker_name": "C-03",
+    "lat": 34.678372,
+    "lng": -82.845109,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-03%20Accessible"
+  },
+  {
+    "zone_id": 107,
+    "zone_name": "C-09 Accessible",
+    "marker_name": "C-09",
+    "lat": 34.681533,
+    "lng": -82.844978,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-09%20Accessible"
+  },
+  {
+    "zone_id": 102,
+    "zone_name": "C-11 Accessible",
+    "marker_name": "C-11",
+    "lat": 34.67307,
+    "lng": -82.836072,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-11%20Accessible"
+  },
+  {
+    "zone_id": 163,
+    "zone_name": "Calhoun Courts Accessible",
+    "marker_name": "Calhoun Ct.",
+    "lat": 34.676757,
+    "lng": -82.829837,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Calhoun%20Courts%20Accessible"
+  },
+  {
+    "zone_id": 316,
+    "zone_name": "Calhoun Dr. Accessible",
+    "marker_name": "Calhoun Dr.",
+    "lat": 34.678238,
+    "lng": -82.837073,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Calhoun%20Dr.%20Accessible"
+  },
+  {
+    "zone_id": 276,
+    "zone_name": "Commons Ct. Accessible",
+    "marker_name": "Commons Court",
+    "lat": 34.674634,
+    "lng": -82.826961,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Commons%20Ct.%20Accessible"
+  },
+  {
+    "zone_id": 149,
+    "zone_name": "Daniel Dr. Accessible",
+    "marker_name": "Daniel Dr.",
+    "lat": 34.681862,
+    "lng": -82.834874,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Daniel%20Dr.%20Accessible"
+  },
+  {
+    "zone_id": 238,
+    "zone_name": "Delta Epsilon Ct. Accessible",
+    "marker_name": "Delta Epsilon Ct.",
+    "lat": 34.677313,
+    "lng": -82.83493,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Delta%20Epsilon%20Ct.%20Accessible"
+  },
+  {
+    "zone_id": 96,
+    "zone_name": "E-01 Accessible",
+    "marker_name": "E-01",
+    "lat": 34.675635,
+    "lng": -82.831675,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-01%20Accessible"
+  },
+  {
+    "zone_id": 119,
+    "zone_name": "E-03 Accessible",
+    "marker_name": "E-03",
+    "lat": 34.673259,
+    "lng": -82.839576,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-03%20Accessible"
+  },
+  {
+    "zone_id": 121,
+    "zone_name": "E-05 Accessible",
+    "marker_name": "E-05",
+    "lat": 34.681102,
+    "lng": -82.841234,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-05%20Accessible"
+  },
+  {
+    "zone_id": 91,
+    "zone_name": "E-06 Accessible",
+    "marker_name": "E-06",
+    "lat": 34.67886,
+    "lng": -82.835006,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-06%20Accessible"
+  },
+  {
+    "zone_id": 123,
+    "zone_name": "E-07 Accessible",
+    "marker_name": "E-07",
+    "lat": 34.680368,
+    "lng": -82.848465,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-07%20Accessible"
+  },
+  {
+    "zone_id": 125,
+    "zone_name": "E-10 Accessible",
+    "marker_name": "E-10",
+    "lat": 34.682321,
+    "lng": -82.834721,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-10%20Accessible"
+  },
+  {
+    "zone_id": 126,
+    "zone_name": "E-11 Accessible",
+    "marker_name": "E-11",
+    "lat": 34.681715,
+    "lng": -82.837867,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-11%20Accessible"
+  },
+  {
+    "zone_id": 379,
+    "zone_name": "E-12 Accessible",
+    "marker_name": "E-12",
+    "lat": 34.683106,
+    "lng": -82.83965,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-12%20Accessible"
+  },
+  {
+    "zone_id": 130,
+    "zone_name": "E-15 Accessible",
+    "marker_name": "E-15",
+    "lat": 34.676447,
+    "lng": -82.835778,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-15%20Accessible"
+  },
+  {
+    "zone_id": 284,
+    "zone_name": "E-20 Accessible",
+    "marker_name": "E-20",
+    "lat": 34.675182,
+    "lng": -82.83367,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-20%20Accessible"
+  },
+  {
+    "zone_id": 136,
+    "zone_name": "E-27 Accessible",
+    "marker_name": "E-27",
+    "lat": 34.680611,
+    "lng": -82.832537,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-27%20Accessible"
+  },
+  {
+    "zone_id": 140,
+    "zone_name": "E-29 Accessible",
+    "marker_name": "E-29",
+    "lat": 34.674566,
+    "lng": -82.837234,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-29%20Accessible"
+  },
+  {
+    "zone_id": 335,
+    "zone_name": "E-31 Accessible",
+    "marker_name": "E-31",
+    "lat": 34.682277,
+    "lng": -82.839727,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-31%20Accessible"
+  },
+  {
+    "zone_id": 142,
+    "zone_name": "E-37 Accessible",
+    "marker_name": "E-37",
+    "lat": 34.68069,
+    "lng": -82.834098,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-37%20Accessible"
+  },
+  {
+    "zone_id": 165,
+    "zone_name": "Edwards Hall Accessible",
+    "marker_name": "Edwards Hall",
+    "lat": 34.676592,
+    "lng": -82.833816,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Edwards%20Hall%20Accessible"
+  },
+  {
+    "zone_id": 150,
+    "zone_name": "Fernow St. Accessible",
+    "marker_name": "Fernow St. South",
+    "lat": 34.674917,
+    "lng": -82.838725,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Fernow%20St.%20Accessible"
+  },
+  {
+    "zone_id": 263,
+    "zone_name": "Fort Hill St. Accessible",
+    "marker_name": "Forthill St.",
+    "lat": 34.678399,
+    "lng": -82.838807,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Fort%20Hill%20St.%20Accessible"
+  },
+  {
+    "zone_id": 255,
+    "zone_name": "G-01 (Walker Golf Lot) Accessible",
+    "marker_name": "Walker Golf Lot",
+    "lat": 34.667028,
+    "lng": -82.843597,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/G-01%20(Walker%20Golf%20Lot)%20Accessible"
+  },
+  {
+    "zone_id": 271,
+    "zone_name": "Godley Snell Research Center Accessible",
+    "marker_name": "Godley Snell",
+    "lat": 34.671975,
+    "lng": -82.832693,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Godley%20Snell%20Research%20Center%20Accessible"
+  },
+  {
+    "zone_id": 166,
+    "zone_name": "Greek Quad Accessible",
+    "marker_name": "Greek Quad",
+    "lat": 34.680638,
+    "lng": -82.839617,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Greek%20Quad%20Accessible"
+  },
+  {
+    "zone_id": 291,
+    "zone_name": "H-01 (Martin Inn) Accessible",
+    "marker_name": "H-01",
+    "lat": 34.664488,
+    "lng": -82.843195,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/H-01%20(Martin%20Inn)%20Accessible"
+  },
+  {
+    "zone_id": 167,
+    "zone_name": "HR Lot Accessible",
+    "marker_name": "HR Lot",
+    "lat": 34.672423,
+    "lng": -82.841783,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/HR%20Lot%20Accessible"
+  },
+  {
+    "zone_id": 266,
+    "zone_name": "Kappa Lambda St. Accessible",
+    "marker_name": "Kappa Lambda St.",
+    "lat": 34.675556,
+    "lng": -82.82649,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Kappa%20Lambda%20St.%20Accessible"
+  },
+  {
+    "zone_id": 282,
+    "zone_name": "Lehotsky Area Accessible",
+    "marker_name": "Lehotsky",
+    "lat": 34.674471,
+    "lng": -82.835492,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Lehotsky%20Area%20Accessible"
+  },
+  {
+    "zone_id": 257,
+    "zone_name": "Lightsey Commons Accessible",
+    "marker_name": "Lightsey Commons",
+    "lat": 34.674055,
+    "lng": -82.827247,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Lightsey%20Commons%20Accessible"
+  },
+  {
+    "zone_id": 172,
+    "zone_name": "LittleJohn North Lot Accessible",
+    "marker_name": "Littlejohn North Lot",
+    "lat": 34.680983,
+    "lng": -82.846577,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/LittleJohn%20North%20Lot%20Accessible"
+  },
+  {
+    "zone_id": 176,
+    "zone_name": "M-01 Accessible",
+    "marker_name": "M-01",
+    "lat": 34.665661,
+    "lng": -82.842936,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/M-01%20Accessible"
+  },
+  {
+    "zone_id": 343,
+    "zone_name": "M-02 Accessible",
+    "marker_name": "M-02",
+    "lat": 34.664245,
+    "lng": -82.84387,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/M-02%20Accessible"
+  },
+  {
+    "zone_id": 318,
+    "zone_name": "McMillan Rd. Accessible",
+    "marker_name": "McMillan West",
+    "lat": 34.676305,
+    "lng": -82.833821,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/McMillan%20Rd.%20Accessible"
+  },
+  {
+    "zone_id": 277,
+    "zone_name": "Morrison Rd. Accessible",
+    "marker_name": "Morrison Rd.",
+    "lat": 34.678928,
+    "lng": -82.827807,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Morrison%20Rd.%20Accessible"
+  },
+  {
+    "zone_id": 156,
+    "zone_name": "Omicron Pi St. Accessible",
+    "marker_name": "Omicron Pi St.",
+    "lat": 34.677097,
+    "lng": -82.827369,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Omicron%20Pi%20St.%20Accessible"
+  },
+  {
+    "zone_id": 269,
+    "zone_name": "P&A Accessible",
+    "marker_name": "P&A",
+    "lat": 34.67399,
+    "lng": -82.833269,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P&A%20Accessible"
+  },
+  {
+    "zone_id": 179,
+    "zone_name": "P-01 Accessible",
+    "marker_name": "P-01",
+    "lat": 34.674378,
+    "lng": -82.849296,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-01%20Accessible"
+  },
+  {
+    "zone_id": 177,
+    "zone_name": "P-01 ext. Accessible",
+    "marker_name": "P-01 Ext.",
+    "lat": 34.674663,
+    "lng": -82.850229,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-01%20ext.%20Accessible"
+  },
+  {
+    "zone_id": 279,
+    "zone_name": "P-04 Accessible",
+    "marker_name": "P-04",
+    "lat": 34.678066,
+    "lng": -82.848425,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-04%20Accessible"
+  },
+  {
+    "zone_id": 260,
+    "zone_name": "P-06 Accessible",
+    "marker_name": "P-06",
+    "lat": 34.683097,
+    "lng": -82.859474,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-06%20Accessible"
+  },
+  {
+    "zone_id": 234,
+    "zone_name": "P-08 Accessible",
+    "marker_name": "P-08",
+    "lat": 34.679098,
+    "lng": -82.817271,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-08%20Accessible"
+  },
+  {
+    "zone_id": 159,
+    "zone_name": "R-08 Accessible",
+    "marker_name": "R-08",
+    "lat": 34.681279,
+    "lng": -82.829851,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-08%20Accessible"
+  },
+  {
+    "zone_id": 161,
+    "zone_name": "R-09 Accessible",
+    "marker_name": "R-09",
+    "lat": 34.680744,
+    "lng": -82.827746,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-09%20Accessible"
+  },
+  {
+    "zone_id": 134,
+    "zone_name": "Redfern Accessible",
+    "marker_name": "Redfern",
+    "lat": 34.675723,
+    "lng": -82.833093,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Redfern%20Accessible"
+  },
+  {
+    "zone_id": 385,
+    "zone_name": "Rowing\u00a0Docks",
+    "marker_name": "Rowing\u00a0Docks",
+    "lat": 34.67765,
+    "lng": -82.854467,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Rowing\u00a0Docks"
+  },
+  {
+    "zone_id": 235,
+    "zone_name": "Sirrine Cr. Accessible",
+    "marker_name": "Sirrine Cr.",
+    "lat": 34.677375,
+    "lng": -82.838826,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Sirrine%20Cr.%20Accessible"
+  },
+  {
+    "zone_id": 309,
+    "zone_name": "South Palmetto Blvd. Accessible",
+    "marker_name": "South Palmetto Blvd.",
+    "lat": 34.675648,
+    "lng": -82.837968,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/South%20Palmetto%20Blvd.%20Accessible"
+  },
+  {
+    "zone_id": 303,
+    "zone_name": "Tau Ct. Accessible",
+    "marker_name": "Tau Ct.",
+    "lat": 34.676837,
+    "lng": -82.837763,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Tau%20Ct.%20Accessible"
+  },
+  {
+    "zone_id": 302,
+    "zone_name": "Theta Kappa Accessible",
+    "marker_name": "Theta Kappa St.",
+    "lat": 34.673779,
+    "lng": -82.828345,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Theta%20Kappa%20Accessible"
+  },
+  {
+    "zone_id": 320,
+    "zone_name": "Tillman Hall (Calhoun Dr.) Accessible",
+    "marker_name": "Tillman Hall",
+    "lat": 34.679891,
+    "lng": -82.836835,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Tillman%20Hall%20(Calhoun%20Dr.)%20Accessible"
+  },
+  {
+    "zone_id": 175,
+    "zone_name": "V-01 (Madren Visitor Lot) Accessible",
+    "marker_name": "V-01",
+    "lat": 34.666551,
+    "lng": -82.84316,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/V-01%20(Madren%20Visitor%20Lot)%20Accessible"
+  },
+  {
+    "zone_id": 170,
+    "zone_name": "West Library Accessible",
+    "marker_name": "West Library",
+    "lat": 34.676663,
+    "lng": -82.836792,
+    "categories": [
+      "ADA"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/West%20Library%20Accessible"
+  },
+  {
+    "zone_id": 323,
+    "zone_name": "E-07 Any Valid Permit",
+    "marker_name": "E-07",
+    "lat": 34.680466,
+    "lng": -82.849205,
+    "categories": [
+      "Any Valid Permit"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-07%20Any%20Valid%20Permit"
+  },
+  {
+    "zone_id": 336,
+    "zone_name": "E-31 Any Valid Permit",
+    "marker_name": "E-31",
+    "lat": 34.682478,
+    "lng": -82.841024,
+    "categories": [
+      "Any Valid Permit"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-31%20Any%20Valid%20Permit"
+  },
+  {
+    "zone_id": 173,
+    "zone_name": "LittleJohn North Lot Any Valid Permit",
+    "marker_name": "Littlejohn North",
+    "lat": 34.680923,
+    "lng": -82.846827,
+    "categories": [
+      "Any Valid Permit"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/LittleJohn%20North%20Lot%20Any%20Valid%20Permit"
+  },
+  {
+    "zone_id": 194,
+    "zone_name": "P-01 ext. Any Valid Permit",
+    "marker_name": "P-01 Ext.",
+    "lat": 34.674662,
+    "lng": -82.850778,
+    "categories": [
+      "Any Valid Permit"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-01%20ext.%20Any%20Valid%20Permit"
+  },
+  {
+    "zone_id": 280,
+    "zone_name": "P-04 Any Valid Permit",
+    "marker_name": "P-04",
+    "lat": 34.677656,
+    "lng": -82.848125,
+    "categories": [
+      "Any Valid Permit"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-04%20Any%20Valid%20Permit"
+  },
+  {
+    "zone_id": 103,
+    "zone_name": "C-11 Carpool",
+    "marker_name": "C-11",
+    "lat": 34.672727,
+    "lng": -82.836361,
+    "categories": [
+      "Carpool"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-11%20Carpool"
+  },
+  {
+    "zone_id": 285,
+    "zone_name": "E-20 Carpool",
+    "marker_name": "E-20",
+    "lat": 34.674904,
+    "lng": -82.83317,
+    "categories": [
+      "Carpool"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-20%20Carpool"
+  },
+  {
+    "zone_id": 143,
+    "zone_name": "E-37 Carpool",
+    "marker_name": "E-37",
+    "lat": 34.681331,
+    "lng": -82.833558,
+    "categories": [
+      "Carpool"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-37%20Carpool"
+  },
+  {
+    "zone_id": 382,
+    "zone_name": "E-38 Carpool",
+    "marker_name": "E-38",
+    "lat": 34.675216,
+    "lng": -82.842255,
+    "categories": [
+      "Carpool"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-38%20Carpool"
+  },
+  {
+    "zone_id": 308,
+    "zone_name": "Ave. of Champions East Commuter",
+    "marker_name": "Ave. of Champions East",
+    "lat": 34.679816,
+    "lng": -82.843543,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Ave.%20of%20Champions%20East%20Commuter"
+  },
+  {
+    "zone_id": 117,
+    "zone_name": "C-01 Commuter",
+    "marker_name": "C-01",
+    "lat": 34.672221,
+    "lng": -82.829196,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-01%20Commuter"
+  },
+  {
+    "zone_id": 180,
+    "zone_name": "C-01 Ext. Commuter",
+    "marker_name": "C-01 ext.",
+    "lat": 34.672776,
+    "lng": -82.827041,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-01%20Ext.%20Commuter"
+  },
+  {
+    "zone_id": 113,
+    "zone_name": "C-03 Commuter",
+    "marker_name": "C-03",
+    "lat": 34.67856,
+    "lng": -82.846122,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-03%20Commuter"
+  },
+  {
+    "zone_id": 115,
+    "zone_name": "C-04 Commuter",
+    "marker_name": "C-04",
+    "lat": 34.676474,
+    "lng": -82.82326,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-04%20Commuter"
+  },
+  {
+    "zone_id": 114,
+    "zone_name": "C-07 Commuter",
+    "marker_name": "C-07",
+    "lat": 34.679897,
+    "lng": -82.843649,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-07%20Commuter"
+  },
+  {
+    "zone_id": 116,
+    "zone_name": "C-09 Commuter",
+    "marker_name": "C-09",
+    "lat": 34.680719,
+    "lng": -82.844846,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-09%20Commuter"
+  },
+  {
+    "zone_id": 105,
+    "zone_name": "C-11 Commuter",
+    "marker_name": "C-11",
+    "lat": 34.672234,
+    "lng": -82.836195,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-11%20Commuter"
+  },
+  {
+    "zone_id": 345,
+    "zone_name": "C-13 Commuter",
+    "marker_name": "C-13",
+    "lat": 34.675488,
+    "lng": -82.843718,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-13%20Commuter"
+  },
+  {
+    "zone_id": 290,
+    "zone_name": "C-15 Commuter",
+    "marker_name": "C-15",
+    "lat": 34.682777,
+    "lng": -82.848095,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-15%20Commuter"
+  },
+  {
+    "zone_id": 325,
+    "zone_name": "Centennial Blvd North Commuter",
+    "marker_name": "Centennial North",
+    "lat": 34.681049,
+    "lng": -82.845176,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Centennial%20Blvd%20North%20Commuter"
+  },
+  {
+    "zone_id": 352,
+    "zone_name": "Centennial Blvd. South Commuter",
+    "marker_name": "Centennial South",
+    "lat": 34.676315,
+    "lng": -82.844409,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Centennial%20Blvd.%20South%20Commuter"
+  },
+  {
+    "zone_id": 174,
+    "zone_name": "LittleJohn North Lot Commuter",
+    "marker_name": "Littlejohn North Lot",
+    "lat": 34.681095,
+    "lng": -82.84648,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/LittleJohn%20North%20Lot%20Commuter"
+  },
+  {
+    "zone_id": 330,
+    "zone_name": "P-05 Commuter",
+    "marker_name": "P-05",
+    "lat": 34.6772184466047,
+    "lng": -82.8156730739647,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-05%20Commuter"
+  },
+  {
+    "zone_id": 378,
+    "zone_name": "P-05 ext. Commuter",
+    "marker_name": "P-05 ext.",
+    "lat": 34.676836,
+    "lng": -82.81531,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-05%20ext.%20Commuter"
+  },
+  {
+    "zone_id": 362,
+    "zone_name": "P-06 Commuter",
+    "marker_name": "P-06",
+    "lat": 34.683328,
+    "lng": -82.859364,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-06%20Commuter"
+  },
+  {
+    "zone_id": 324,
+    "zone_name": "P-07 Commuter",
+    "marker_name": "P-07",
+    "lat": 34.67878,
+    "lng": -82.817589,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-07%20Commuter"
+  },
+  {
+    "zone_id": 329,
+    "zone_name": "P-08 Commuter",
+    "marker_name": "P-08",
+    "lat": 34.679618,
+    "lng": -82.81763,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-08%20Commuter"
+  },
+  {
+    "zone_id": 155,
+    "zone_name": "Ravenel Rd. Commuter",
+    "marker_name": "Ravenel Road",
+    "lat": 34.681409,
+    "lng": -82.846587,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Ravenel%20Rd.%20Commuter"
+  },
+  {
+    "zone_id": 218,
+    "zone_name": "Williamson Rd. Commuter",
+    "marker_name": "Williamson Road",
+    "lat": 34.681945,
+    "lng": -82.843175,
+    "categories": [
+      "Commuter"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Williamson%20Rd.%20Commuter"
+  },
+  {
+    "zone_id": 111,
+    "zone_name": "C-03 EV Charging",
+    "marker_name": "C-03",
+    "lat": 34.679138,
+    "lng": -82.84568,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-03%20EV%20Charging"
+  },
+  {
+    "zone_id": 110,
+    "zone_name": "C-04 EV Charging",
+    "marker_name": "C-04",
+    "lat": 34.67631,
+    "lng": -82.822837,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-04%20EV%20Charging"
+  },
+  {
+    "zone_id": 99,
+    "zone_name": "E-01 EV Charging",
+    "marker_name": "E-01",
+    "lat": 34.6754,
+    "lng": -82.831275,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-01%20EV%20Charging"
+  },
+  {
+    "zone_id": 131,
+    "zone_name": "E-22 EV Charging",
+    "marker_name": "E-22",
+    "lat": 34.671761,
+    "lng": -82.835332,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-22%20EV%20Charging"
+  },
+  {
+    "zone_id": 137,
+    "zone_name": "E-27 EV Charging",
+    "marker_name": "E-27",
+    "lat": 34.681011,
+    "lng": -82.832971,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-27%20EV%20Charging"
+  },
+  {
+    "zone_id": 338,
+    "zone_name": "E-31 EV Charging",
+    "marker_name": "E-31",
+    "lat": 34.682427,
+    "lng": -82.839952,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-31%20EV%20Charging"
+  },
+  {
+    "zone_id": 381,
+    "zone_name": "E-40 EV Charging",
+    "marker_name": "E-40",
+    "lat": 34.667443,
+    "lng": -82.842317,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-40%20EV%20Charging"
+  },
+  {
+    "zone_id": 261,
+    "zone_name": "P-06 EV Charging",
+    "marker_name": "P-06",
+    "lat": 34.683093,
+    "lng": -82.85917,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-06%20EV%20Charging"
+  },
+  {
+    "zone_id": 289,
+    "zone_name": "P-07 EV Charging",
+    "marker_name": "P-07",
+    "lat": 34.679201,
+    "lng": -82.817961,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-07%20EV%20Charging"
+  },
+  {
+    "zone_id": 158,
+    "zone_name": "R-06 EV Charging",
+    "marker_name": "R-06",
+    "lat": 34.674687,
+    "lng": -82.824547,
+    "categories": [
+      "EV Charging"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-06%20EV%20Charging"
+  },
+  {
+    "zone_id": 315,
+    "zone_name": "Ave. of Champions West Employee",
+    "marker_name": "Ave. of Champions West",
+    "lat": 34.679351,
+    "lng": -82.846084,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Ave.%20of%20Champions%20West%20Employee"
+  },
+  {
+    "zone_id": 77,
+    "zone_name": "Bryan Cr. Employee",
+    "marker_name": "Bryan Cr.",
+    "lat": 34.677618,
+    "lng": -82.832385,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Bryan%20Cr.%20Employee"
+  },
+  {
+    "zone_id": 108,
+    "zone_name": "C-07 Employee",
+    "marker_name": "C-07",
+    "lat": 34.679835,
+    "lng": -82.844362,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-07%20Employee"
+  },
+  {
+    "zone_id": 375,
+    "zone_name": "Calhoun Courts Employee",
+    "marker_name": "Calhoun Ct.",
+    "lat": 34.677192,
+    "lng": -82.82975,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Calhoun%20Courts%20Employee"
+  },
+  {
+    "zone_id": 317,
+    "zone_name": "Calhoun Dr. Employee",
+    "marker_name": "Calhoun Dr.",
+    "lat": 34.677879,
+    "lng": -82.837278,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Calhoun%20Dr.%20Employee"
+  },
+  {
+    "zone_id": 313,
+    "zone_name": "Cherry Rd. Employee",
+    "marker_name": "Cherry Rd.",
+    "lat": 34.678444,
+    "lng": -82.830132,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Cherry%20Rd.%20Employee"
+  },
+  {
+    "zone_id": 237,
+    "zone_name": "Civil Service Dr. Employee",
+    "marker_name": "Civil Service Dr.",
+    "lat": 34.675094,
+    "lng": -82.837641,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Civil%20Service%20Dr.%20Employee"
+  },
+  {
+    "zone_id": 281,
+    "zone_name": "Daniel Dr. Employee",
+    "marker_name": "Daniel Dr.",
+    "lat": 34.682061,
+    "lng": -82.835709,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Daniel%20Dr.%20Employee"
+  },
+  {
+    "zone_id": 100,
+    "zone_name": "E-01 Employee",
+    "marker_name": "E-01",
+    "lat": 34.675195,
+    "lng": -82.832071,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-01%20Employee"
+  },
+  {
+    "zone_id": 185,
+    "zone_name": "E-03 Employee",
+    "marker_name": "E-03",
+    "lat": 34.672932,
+    "lng": -82.839798,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-03%20Employee"
+  },
+  {
+    "zone_id": 184,
+    "zone_name": "E-05 Employee",
+    "marker_name": "E-05",
+    "lat": 34.680954,
+    "lng": -82.840581,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-05%20Employee"
+  },
+  {
+    "zone_id": 95,
+    "zone_name": "E-06 Employee",
+    "marker_name": "E-06",
+    "lat": 34.678753,
+    "lng": -82.8347,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-06%20Employee"
+  },
+  {
+    "zone_id": 186,
+    "zone_name": "E-07 Employee",
+    "marker_name": "E-07",
+    "lat": 34.680615,
+    "lng": -82.848555,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-07%20Employee"
+  },
+  {
+    "zone_id": 32,
+    "zone_name": "E-08",
+    "marker_name": "E-08",
+    "lat": 34.671557,
+    "lng": -82.842087,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-08"
+  },
+  {
+    "zone_id": 124,
+    "zone_name": "E-09 Employee",
+    "marker_name": "E-09",
+    "lat": 34.671576,
+    "lng": -82.840944,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-09%20Employee"
+  },
+  {
+    "zone_id": 267,
+    "zone_name": "E-10 Employee",
+    "marker_name": "E-10",
+    "lat": 34.682697,
+    "lng": -82.834491,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-10%20Employee"
+  },
+  {
+    "zone_id": 367,
+    "zone_name": "E-11 Employee",
+    "marker_name": "E-11",
+    "lat": 34.681866,
+    "lng": -82.837868,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-11%20Employee"
+  },
+  {
+    "zone_id": 129,
+    "zone_name": "E-12 Employee",
+    "marker_name": "E-12",
+    "lat": 34.682678,
+    "lng": -82.838894,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-12%20Employee"
+  },
+  {
+    "zone_id": 254,
+    "zone_name": "E-14 Employee",
+    "marker_name": "E-14",
+    "lat": 34.680989,
+    "lng": -82.842527,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-14%20Employee"
+  },
+  {
+    "zone_id": 286,
+    "zone_name": "E-20 Employee",
+    "marker_name": "E-20",
+    "lat": 34.67516,
+    "lng": -82.833269,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-20%20Employee"
+  },
+  {
+    "zone_id": 187,
+    "zone_name": "E-22 Employee",
+    "marker_name": "E-22",
+    "lat": 34.671736,
+    "lng": -82.835646,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-22%20Employee"
+  },
+  {
+    "zone_id": 188,
+    "zone_name": "E-27 Employee",
+    "marker_name": "E-27",
+    "lat": 34.680952,
+    "lng": -82.832998,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-27%20Employee"
+  },
+  {
+    "zone_id": 368,
+    "zone_name": "E-28 Employee",
+    "marker_name": "E-28",
+    "lat": 34.682153,
+    "lng": -82.829584,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-28%20Employee"
+  },
+  {
+    "zone_id": 189,
+    "zone_name": "E-29 Employee",
+    "marker_name": "E-29",
+    "lat": 34.674479,
+    "lng": -82.837653,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-29%20Employee"
+  },
+  {
+    "zone_id": 337,
+    "zone_name": "E-31 Employee",
+    "marker_name": "E-31",
+    "lat": 34.682398,
+    "lng": -82.840341,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-31%20Employee"
+  },
+  {
+    "zone_id": 373,
+    "zone_name": "E-32 Employee",
+    "marker_name": "E-32",
+    "lat": 34.67833,
+    "lng": -82.83813,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-32%20Employee"
+  },
+  {
+    "zone_id": 296,
+    "zone_name": "E-33 Employee",
+    "marker_name": "E-33",
+    "lat": 34.676512,
+    "lng": -82.832581,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-33%20Employee"
+  },
+  {
+    "zone_id": 133,
+    "zone_name": "E-34 Employee",
+    "marker_name": "E-34",
+    "lat": 34.672907,
+    "lng": -82.835483,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-34%20Employee"
+  },
+  {
+    "zone_id": 374,
+    "zone_name": "E-35 Employee",
+    "marker_name": "E-35",
+    "lat": 34.678955,
+    "lng": -82.840595,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-35%20Employee"
+  },
+  {
+    "zone_id": 190,
+    "zone_name": "E-37 Employee",
+    "marker_name": "E-37",
+    "lat": 34.681152,
+    "lng": -82.833915,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-37%20Employee"
+  },
+  {
+    "zone_id": 341,
+    "zone_name": "E-38 Employee",
+    "marker_name": "E-38",
+    "lat": 34.675226,
+    "lng": -82.842331,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-38%20Employee"
+  },
+  {
+    "zone_id": 333,
+    "zone_name": "E-40 Employee",
+    "marker_name": "E-40",
+    "lat": 34.667634,
+    "lng": -82.842371,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-40%20Employee"
+  },
+  {
+    "zone_id": 322,
+    "zone_name": "Fernow St. Employee",
+    "marker_name": "Fernow St. South",
+    "lat": 34.676547,
+    "lng": -82.838337,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Fernow%20St.%20Employee"
+  },
+  {
+    "zone_id": 272,
+    "zone_name": "Godley Snell Research Center Employee",
+    "marker_name": "Godley Snell",
+    "lat": 34.671926,
+    "lng": -82.83255,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Godley%20Snell%20Research%20Center%20Employee"
+  },
+  {
+    "zone_id": 169,
+    "zone_name": "HR Lot Employee",
+    "marker_name": "HR Lot",
+    "lat": 34.6723,
+    "lng": -82.841922,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/HR%20Lot%20Employee"
+  },
+  {
+    "zone_id": 153,
+    "zone_name": "Heisman St. Employee",
+    "marker_name": "Heisman St.",
+    "lat": 34.681447,
+    "lng": -82.842292,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Heisman%20St.%20Employee"
+  },
+  {
+    "zone_id": 386,
+    "zone_name": "IPTAY",
+    "marker_name": "IPTAY",
+    "lat": 34.679115,
+    "lng": -82.84486,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/IPTAY"
+  },
+  {
+    "zone_id": 283,
+    "zone_name": "Lehotsky Area Employee",
+    "marker_name": "Lehotsky",
+    "lat": 34.674178,
+    "lng": -82.835543,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Lehotsky%20Area%20Employee"
+  },
+  {
+    "zone_id": 371,
+    "zone_name": "Lightsey Commons Employee",
+    "marker_name": "Lightsey Commons",
+    "lat": 34.674086,
+    "lng": -82.827004,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Lightsey%20Commons%20Employee"
+  },
+  {
+    "zone_id": 319,
+    "zone_name": "McMillan Rd. Employee",
+    "marker_name": "McMillan West",
+    "lat": 34.676187,
+    "lng": -82.834466,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/McMillan%20Rd.%20Employee"
+  },
+  {
+    "zone_id": 270,
+    "zone_name": "P&A Employee",
+    "marker_name": "P&A",
+    "lat": 34.674468,
+    "lng": -82.832847,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P&A%20Employee"
+  },
+  {
+    "zone_id": 241,
+    "zone_name": "Parkway Dr. Employee",
+    "marker_name": "Parkway Dr.",
+    "lat": 34.678713,
+    "lng": -82.832549,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Parkway%20Dr.%20Employee"
+  },
+  {
+    "zone_id": 369,
+    "zone_name": "R-09 Employee",
+    "marker_name": "R-09",
+    "lat": 34.680783,
+    "lng": -82.827755,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-09%20Employee"
+  },
+  {
+    "zone_id": 273,
+    "zone_name": "Rho Dr. Employee",
+    "marker_name": "Rho Dr.",
+    "lat": 34.675513,
+    "lng": -82.840216,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Rho%20Dr.%20Employee"
+  },
+  {
+    "zone_id": 236,
+    "zone_name": "Sirrine Cr. Employee",
+    "marker_name": "Sirrine Cr.",
+    "lat": 34.677445,
+    "lng": -82.838796,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Sirrine%20Cr.%20Employee"
+  },
+  {
+    "zone_id": 312,
+    "zone_name": "South Palmetto Blvd. Employee",
+    "marker_name": "South Palmetto Blvd.",
+    "lat": 34.67595,
+    "lng": -82.839386,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/South%20Palmetto%20Blvd.%20Employee"
+  },
+  {
+    "zone_id": 321,
+    "zone_name": "Tillman Hall (Calhoun Dr.) Employee",
+    "marker_name": "Tillman Hall",
+    "lat": 34.67985,
+    "lng": -82.836071,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Tillman%20Hall%20(Calhoun%20Dr.)%20Employee"
+  },
+  {
+    "zone_id": 348,
+    "zone_name": "Williamson Rd. Employee",
+    "marker_name": "Williamson Rd.",
+    "lat": 34.67897,
+    "lng": -82.842012,
+    "categories": [
+      "Employee"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Williamson%20Rd.%20Employee"
+  },
+  {
+    "zone_id": 383,
+    "zone_name": "Calhoun Dr. LEV",
+    "marker_name": "Calhoun Dr.",
+    "lat": 34.677877,
+    "lng": -82.837344,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Calhoun%20Dr.%20LEV"
+  },
+  {
+    "zone_id": 98,
+    "zone_name": "E-01 LEV",
+    "marker_name": "E-01",
+    "lat": 34.675347,
+    "lng": -82.831902,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-01%20LEV"
+  },
+  {
+    "zone_id": 118,
+    "zone_name": "E-03 LEV",
+    "marker_name": "E-03",
+    "lat": 34.673381,
+    "lng": -82.83979,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-03%20LEV"
+  },
+  {
+    "zone_id": 120,
+    "zone_name": "E-05 LEV",
+    "marker_name": "E-05",
+    "lat": 34.680922,
+    "lng": -82.839951,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-05%20LEV"
+  },
+  {
+    "zone_id": 92,
+    "zone_name": "E-06 LEV",
+    "marker_name": "E-06",
+    "lat": 34.678702,
+    "lng": -82.834822,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-06%20LEV"
+  },
+  {
+    "zone_id": 253,
+    "zone_name": "E-14 LEV",
+    "marker_name": "E-14",
+    "lat": 34.680826,
+    "lng": -82.842577,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-14%20LEV"
+  },
+  {
+    "zone_id": 334,
+    "zone_name": "E-31 LEV",
+    "marker_name": "E-31",
+    "lat": 34.682286,
+    "lng": -82.839818,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-31%20LEV"
+  },
+  {
+    "zone_id": 132,
+    "zone_name": "E-34 LEV",
+    "marker_name": "E-34",
+    "lat": 34.673226,
+    "lng": -82.835335,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-34%20LEV"
+  },
+  {
+    "zone_id": 168,
+    "zone_name": "HR Lot LEV",
+    "marker_name": "HR Lot",
+    "lat": 34.672386,
+    "lng": -82.841868,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/HR%20Lot%20LEV"
+  },
+  {
+    "zone_id": 310,
+    "zone_name": "South Palmetto Blvd. LEV",
+    "marker_name": "South Palmetto Blvd.",
+    "lat": 34.67567,
+    "lng": -82.838275,
+    "categories": [
+      "LEV"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/South%20Palmetto%20Blvd.%20LEV"
+  },
+  {
+    "zone_id": 145,
+    "zone_name": "Bryan Cr. Metered",
+    "marker_name": "Bryan Cr.",
+    "lat": 34.677622,
+    "lng": -82.832365,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Bryan%20Cr.%20Metered"
+  },
+  {
+    "zone_id": 148,
+    "zone_name": "Byrnes Hall Metered",
+    "marker_name": "Byrnes Hall",
+    "lat": 34.677417,
+    "lng": -82.830811,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Byrnes%20Hall%20Metered"
+  },
+  {
+    "zone_id": 90,
+    "zone_name": "C-01 Metered",
+    "marker_name": "C-01",
+    "lat": 34.672493,
+    "lng": -82.827639,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-01%20Metered"
+  },
+  {
+    "zone_id": 106,
+    "zone_name": "C-09 Metered",
+    "marker_name": "C-09",
+    "lat": 34.680322,
+    "lng": -82.844842,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-09%20Metered"
+  },
+  {
+    "zone_id": 101,
+    "zone_name": "C-11 Metered",
+    "marker_name": "C-11",
+    "lat": 34.673184,
+    "lng": -82.836094,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/C-11%20Metered"
+  },
+  {
+    "zone_id": 164,
+    "zone_name": "Calhoun Courts Metered",
+    "marker_name": "Calhoun Ct.",
+    "lat": 34.676997,
+    "lng": -82.829742,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Calhoun%20Courts%20Metered"
+  },
+  {
+    "zone_id": 97,
+    "zone_name": "E-01 Metered",
+    "marker_name": "E-01",
+    "lat": 34.675566,
+    "lng": -82.832056,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-01%20Metered"
+  },
+  {
+    "zone_id": 128,
+    "zone_name": "E-12 Metered",
+    "marker_name": "E-12",
+    "lat": 34.682729,
+    "lng": -82.839753,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-12%20Metered"
+  },
+  {
+    "zone_id": 135,
+    "zone_name": "E-27 Metered",
+    "marker_name": "E-27",
+    "lat": 34.680775,
+    "lng": -82.833159,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-27%20Metered"
+  },
+  {
+    "zone_id": 139,
+    "zone_name": "E-29 Metered",
+    "marker_name": "E-29",
+    "lat": 34.674149,
+    "lng": -82.837387,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-29%20Metered"
+  },
+  {
+    "zone_id": 151,
+    "zone_name": "Fernow St. Metered",
+    "marker_name": "Fernow St. South",
+    "lat": 34.675165,
+    "lng": -82.838654,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Fernow%20St.%20Metered"
+  },
+  {
+    "zone_id": 264,
+    "zone_name": "Fort Hill St. Metered",
+    "marker_name": "Forthill St.",
+    "lat": 34.678419,
+    "lng": -82.83868,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Fort%20Hill%20St.%20Metered"
+  },
+  {
+    "zone_id": 152,
+    "zone_name": "Heisman St. Metered",
+    "marker_name": "Heisman St.",
+    "lat": 34.681463,
+    "lng": -82.841857,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Heisman%20St.%20Metered"
+  },
+  {
+    "zone_id": 258,
+    "zone_name": "Lightsey Commons Metered",
+    "marker_name": "Lightsey Commons",
+    "lat": 34.674009,
+    "lng": -82.827022,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Lightsey%20Commons%20Metered"
+  },
+  {
+    "zone_id": 154,
+    "zone_name": "McGinty Ct. Metered",
+    "marker_name": "McGinty Ct.",
+    "lat": 34.675213,
+    "lng": -82.834993,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/McGinty%20Ct.%20Metered"
+  },
+  {
+    "zone_id": 157,
+    "zone_name": "Omicron Pi St. Metered",
+    "marker_name": "Omicron Pi St.",
+    "lat": 34.677341,
+    "lng": -82.826778,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Omicron%20Pi%20St.%20Metered"
+  },
+  {
+    "zone_id": 178,
+    "zone_name": "P-01 ext. Metered",
+    "marker_name": "P-01 Ext.",
+    "lat": 34.674688,
+    "lng": -82.850755,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/P-01%20ext.%20Metered"
+  },
+  {
+    "zone_id": 160,
+    "zone_name": "R-08 Metered",
+    "marker_name": "R-08",
+    "lat": 34.68155,
+    "lng": -82.830189,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-08%20Metered"
+  },
+  {
+    "zone_id": 377,
+    "zone_name": "Sirrine Cr. Metered",
+    "marker_name": "Sirrine Cr.",
+    "lat": 34.67741,
+    "lng": -82.838748,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Sirrine%20Cr.%20Metered"
+  },
+  {
+    "zone_id": 171,
+    "zone_name": "West Library Metered",
+    "marker_name": "West Library",
+    "lat": 34.676732,
+    "lng": -82.836969,
+    "categories": [
+      "Metered"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/West%20Library%20Metered"
+  },
+  {
+    "zone_id": 354,
+    "zone_name": "Morrison Rd. Resident",
+    "marker_name": "Morrison Rd.",
+    "lat": 34.679007,
+    "lng": -82.826012,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Morrison%20Rd.%20Resident"
+  },
+  {
+    "zone_id": 240,
+    "zone_name": "Press Rd. Resident",
+    "marker_name": "Press Rd.",
+    "lat": 34.6776,
+    "lng": -82.845639,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Press%20Rd.%20Resident"
+  },
+  {
+    "zone_id": 332,
+    "zone_name": "R-01 ext. Resident",
+    "marker_name": "R-01 Ext.",
+    "lat": 34.67813,
+    "lng": -82.819645,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-01%20ext.%20Resident"
+  },
+  {
+    "zone_id": 331,
+    "zone_name": "R-02 Resident",
+    "marker_name": "R-02",
+    "lat": 34.674551,
+    "lng": -82.843062,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-02%20Resident"
+  },
+  {
+    "zone_id": 268,
+    "zone_name": "R-04 Resident",
+    "marker_name": "R-04",
+    "lat": 34.673332,
+    "lng": -82.82636,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-04%20Resident"
+  },
+  {
+    "zone_id": 305,
+    "zone_name": "R-04 ext. Resident",
+    "marker_name": "R-04 Ext.",
+    "lat": 34.675254,
+    "lng": -82.824923,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-04%20ext.%20Resident"
+  },
+  {
+    "zone_id": 328,
+    "zone_name": "R-06 Resident",
+    "marker_name": "R-06",
+    "lat": 34.674257,
+    "lng": -82.825215,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-06%20Resident"
+  },
+  {
+    "zone_id": 327,
+    "zone_name": "R-10 Resident",
+    "marker_name": "R-10",
+    "lat": 34.680662,
+    "lng": -82.823255,
+    "categories": [
+      "Resident"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/R-10%20Resident"
+  },
+  {
+    "zone_id": 384,
+    "zone_name": "Calhoun Dr. Visitor",
+    "marker_name": "Calhoun Dr.",
+    "lat": 34.677282,
+    "lng": -82.837721,
+    "categories": [
+      "Visitor"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/Calhoun%20Dr.%20Visitor"
+  },
+  {
+    "zone_id": 355,
+    "zone_name": "E-36 Visitor",
+    "marker_name": "E-36",
+    "lat": 34.683717,
+    "lng": -82.863437,
+    "categories": [
+      "Visitor"
+    ],
+    "external_map_url": "https://clemsonparking.exactpark.com/zone/E-36%20Visitor"
+  }
+]
